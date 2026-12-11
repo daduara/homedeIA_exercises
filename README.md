@@ -20,8 +20,8 @@ HTML, CSS
 ## Como rodar
 
 ```sh
-git clone https://github.com/daduara-estudos/rocketseat-home-ia.git
-cd rocketseat-home-ia
+git clone https://github.com/daduara-estudos/home-ia-generativa.git
+cd home-ia-generativa
 ```
 
 Abra o `index.html` no navegador. Não há build nem dependências.
